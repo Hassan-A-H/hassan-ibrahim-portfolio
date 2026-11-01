@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07060d">
+<meta name="color-scheme" content="dark">
+<title>Hassan Ibrahim | Full-Stack Developer & AI Applications</title>
+<meta name="description" content="Hassan Ibrahim is a full-stack developer and Applied Computer Science M.Eng. student building web applications and AI-powered tools with JavaScript, React, Node.js, and Python.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div id="loader">
+    <div class="loader-initials">HI</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-label">loading portfolio</div>
+  </div>
+
+  <canvas id="particle-canvas"></canvas>
+  <div class="noise-overlay"></div>
+
+  <header>
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo"><img src="assets/profile.jpg" alt="Hassan Ibrahim" class="nav-avatar">Hassan Ibrahim</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="availability-tag"><span class="dot"></span> Open to working-student & junior developer opportunities</div>
+          <h1 class="hero-name">Hassan Ibrahim</h1>
+          <p class="hero-role">Full-Stack Developer</p>
+          <p class="hero-summary">I build full-stack web applications and AI-powered tools with React, Node.js, and Python. I enjoy turning practical problems into clear, maintainable software—from REST APIs to LLM-powered workflows.</p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Let's Connect</a>
+          </div>
+        </div>
+
+        <div class="hero-card-stage">
+          <div class="hero-glow"></div>
+          <div class="hero-card">
+            <div class="avatar-wrap">
+              <div class="dashed-ring"></div>
+              <div class="avatar"><img src="assets/profile.jpg" alt="Hassan Ibrahim"></div>
+            </div>
+            <h3>Hassan Ibrahim</h3>
+            <p class="role-line">Full-Stack Developer · M.Eng. Student @ THD</p>
+            <div class="stat-row">
+              <div class="stat"><b>Full-stack</b><span>Web development</span></div>
+              <div class="stat"><b>Applied AI</b><span>LLM-powered tools</span></div>
+              <div class="stat"><b>M.Eng.</b><span>Applied Computer Science</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+      <div class="marquee-track">
+        <span>
+          <em>ALX</em> Software Engineering Program
+          <em>Technische Hochschule Deggendorf</em>
+          <em>Alexandria University</em>
+          Open Source on GitHub
+          <em>ALX</em> Software Engineering Program
+          <em>Technische Hochschule Deggendorf</em>
+          <em>Alexandria University</em>
+          Open Source on GitHub
+        </span>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head" data-reveal="up">
+          <h2 class="section-title">Skills & Toolkit</h2>
+          <p>Technologies and tools I use across full-stack and applied AI work.</p>
+        </div>
+
+        <div class="skill-group-grid" data-reveal="up">
+          <article class="skill-group">
+            <h3>Languages</h3>
+            <div class="chip-cloud">
+              <span class="chip tech-chip">JavaScript</span>
+              <span class="chip tech-chip">Python</span>
+              <span class="chip tech-chip">C</span>
+              <span class="chip tech-chip">C++</span>
+            </div>
+          </article>
+          <article class="skill-group">
+            <h3>Frontend</h3>
+            <div class="chip-cloud">
+              <span class="chip tech-chip">React</span>
+              <span class="chip tech-chip">Vite</span>
+              <span class="chip tech-chip">HTML5</span>
+              <span class="chip tech-chip">CSS3</span>
+              <span class="chip tech-chip">Bootstrap</span>
+              <span class="chip tech-chip">Sass</span>
+            </div>
+          </article>
+          <article class="skill-group">
+            <h3>Backend & Data</h3>
+            <div class="chip-cloud">
+              <span class="chip tech-chip">Node.js</span>
+              <span class="chip tech-chip">Express</span>
+              <span class="chip tech-chip">REST APIs</span>
+              <span class="chip tech-chip">MongoDB</span>
+              <span class="chip tech-chip">MySQL</span>
+              <span class="chip tech-chip">Stripe</span>
+            </div>
+          </article>
+          <article class="skill-group">
+            <h3>Applied AI</h3>
+            <div class="chip-cloud">
+              <span class="chip tech-chip">AI Agents</span>
+              <span class="chip tech-chip">LLM Tool Calling</span>
+              <span class="chip tech-chip">RAG</span>
+              <span class="chip tech-chip">Embeddings</span>
+            </div>
+          </article>
+          <article class="skill-group">
+            <h3>Tools & Practices</h3>
+            <div class="chip-cloud">
+              <span class="chip tech-chip">Git & GitHub</span>
+              <span class="chip tech-chip">Docker</span>
+              <span class="chip tech-chip">AWS</span>
+              <span class="chip tech-chip">CI/CD</span>
+              <span class="chip tech-chip">GitHub Actions</span>
+              <span class="chip tech-chip">Unit Testing</span>
+              <span class="chip tech-chip">Scrum & Kanban</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head" data-reveal="up">
+          <h2 class="section-title">Experience</h2>
+          <p>Where I've been building, deploying and learning on the job.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-reveal="left">
+            <div class="timeline-dot"></div>
+            <div class="job-card">
+              <div class="job-top">
+                <div>
+                  <div class="job-title">Software Engineer Trainee</div>
+                </div>
+                <div class="job-meta">Sep 2023 — Present<br>Alexandria, Egypt</div>
+              </div>
+              <div class="job-company">ALX</div>
+              <p class="job-desc">Building and deploying full-stack web applications with ReactJS, NodeJS, ExpressJS and MongoDB, while collaborating in agile teams and shipping features through automated pipelines.</p>
+              <div class="job-badges">
+                
+                <span class="chip">CI/CD with GitHub Actions</span>
+                <span class="chip">REST API Development</span>
+                <span class="chip">Scrum & Kanban Collaboration</span>
+                <span class="chip">Unit Testing & Debugging</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head" data-reveal="up">
+          <h2 class="section-title">Projects</h2>
+          <p>Selected projects showcasing full-stack development, API design, payments, and applied AI.</p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card" data-reveal="up">
+            <span class="project-emoji">🤖</span>
+            <h3>ShopAssist AI</h3>
+            <p>A learning prototype for AI-assisted customer support, built without an agent framework. Its Node.js and Express backend defines tools for customer and order lookups, product search, support-ticket creation, and order cancellation behind a server-stored human-approval step. Policy Q&A uses embedding-based retrieval, with MongoDB-backed conversation state and a React client. The project is not production-deployed; running the complete flow requires MongoDB, generated policy embeddings, and configured LLM credentials.</p>
+            <div class="project-tags">
+              <span class="chip">Node.js</span>
+              <span class="chip">Express</span>
+              <span class="chip">React</span>
+              <span class="chip">MongoDB</span>
+              <span class="chip">RAG</span>
+              <span class="chip">LLM Tool Calling</span>
+            </div>
+            <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent" target="_blank" rel="noopener">View Repo →</a>
+          </div>
+
+          <div class="project-card" data-reveal="up">
+            <span class="project-emoji">🍔</span>
+            <h3>Burger Ordering System</h3>
+            <p>A responsive burger-ordering platform featuring custom state management and dynamic pricing.</p>
+            <div class="project-tags">
+              <span class="chip">ReactJS</span>
+              <span class="chip">Custom State Management</span>
+              <span class="chip">UI/UX</span>
+            </div>
+          </div>
+
+          <div class="project-card" data-reveal="up">
+            <span class="project-emoji">🧭</span>
+            <h3>Tour Booking Website</h3>
+            <p>A tour reservation platform with Stripe payment integration, REST APIs, and MongoDB.</p>
+            <div class="project-tags">
+              <span class="chip">NodeJS</span>
+              <span class="chip">Express</span>
+              <span class="chip">MongoDB</span>
+              <span class="chip">Stripe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & LANGUAGES -->
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head" data-reveal="up">
+          <h2 class="section-title">Education & Languages</h2>
+          <p>My academic background and the languages I work in.</p>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card" data-reveal="left">
+            <div class="edu-date">Oct 2024 — Present</div>
+            <h3>M.Eng. Applied Computer Science</h3>
+            <p class="edu-inst">Technische Hochschule Deggendorf (THD), Germany</p>
+          </div>
+          <div class="edu-card" data-reveal="right">
+            <div class="edu-date">Sep 2016 — Aug 2021</div>
+            <h3>B.Sc. Mechanical Engineering (Automotive Engineering)</h3>
+            <p class="edu-inst">Faculty of Engineering, Alexandria University, Egypt</p>
+            <p class="edu-note">Thesis: HVAC System Design for Hospitals and Clinics</p>
+          </div>
+        </div>
+
+        <div class="lang-row" data-reveal="up">
+          <div class="lang-badge">
+            <h4>Arabic</h4>
+            <p class="lang-level">Native</p>
+          </div>
+          <div class="lang-badge">
+            <h4>German</h4>
+            <p class="lang-level">B1 — Learning</p>
+          </div>
+          <div class="lang-badge">
+            <h4>English</h4>
+            <p class="lang-level">Professional</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div data-reveal="left">
+          <div class="section-head" style="margin-bottom:36px;">
+            <h2 class="section-title">Get In Touch</h2>
+            <p>Open to remote roles and relocation — happy to talk about full-stack opportunities or open-source collaboration.</p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <div><h4>Email</h4><p><a href="mailto:hasnibrahm23@gmail.com">hasnibrahm23@gmail.com</a></p></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2Z"/></svg></div>
+            <div><h4>Phone</h4><p><a href="tel:+491747424861">+49 174 7424861</a></p></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h4>Location</h4><p>Munich, Germany</p></div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+            <div><h4>Availability</h4><p>Remote & relocation friendly</p></div>
+          </div>
+        </div>
+
+        <div data-reveal="right">
+          <div class="ripple-stage">
+            <div class="ripple"></div>
+            <div class="ripple"></div>
+            <div class="ripple"></div>
+            <div class="ripple-avatar"><img src="assets/profile.jpg" alt="Hassan Ibrahim"></div>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/Hassan-A-H" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.55 2.34 1.1 2.91.84.09-.66.35-1.1.63-1.36-2.22-.26-4.56-1.14-4.56-5.05 0-1.12.39-2.03 1.03-2.74-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.9-1.32 2.74-1.05 2.74-1.05.56 1.42.21 2.47.1 2.73.65.71 1.03 1.62 1.03 2.74 0 3.92-2.34 4.78-4.57 5.04.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/enghassanahmed23" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M6.94 8.5H3.56V20.5H6.94V8.5ZM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94ZM20.44 20.5h-3.37v-6.17c0-1.47-.03-3.37-2.05-3.37-2.06 0-2.37 1.6-2.37 3.26v6.28H9.28V8.5h3.24v1.64h.05c.45-.85 1.55-1.75 3.2-1.75 3.42 0 4.05 2.25 4.05 5.18v6.93Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Hassan Ibrahim. Built with plain HTML, CSS & JavaScript.</div>
+  </footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
