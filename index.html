@@ -199,20 +199,36 @@
         </div>
 
         <div class="projects-grid">
-          <div class="project-card" data-reveal="up">
-            <span class="project-emoji">🤖</span>
-            <h3>ShopAssist AI</h3>
-            <p>A learning prototype for AI-assisted customer support, built without an agent framework. Its Node.js and Express backend defines tools for customer and order lookups, product search, support-ticket creation, and order cancellation behind a server-stored human-approval step. Policy Q&A uses embedding-based retrieval, with MongoDB-backed conversation state and a React client. The project is not production-deployed; running the complete flow requires MongoDB, generated policy embeddings, and configured LLM credentials.</p>
-            <div class="project-tags">
-              <span class="chip">Node.js</span>
-              <span class="chip">Express</span>
-              <span class="chip">React</span>
-              <span class="chip">MongoDB</span>
-              <span class="chip">RAG</span>
-              <span class="chip">LLM Tool Calling</span>
+          <article class="project-card shopassist" data-reveal="up" aria-labelledby="shopassist-title">
+            <div>
+              <span class="kicker">Featured project</span>
+              <h3 id="shopassist-title">ShopAssist AI</h3>
+              <p>I built a customer support agent that looks up orders and answers questions about store policies. It waits for human approval before cancelling an order and can switch AI providers if one fails.</p>
+              <div class="project-tags">
+                <span class="chip">React</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">Express</span>
+                <span class="chip">MongoDB</span>
+                <span class="chip">RAG</span>
+              </div>
+              <p>In a six-question test, the system ranked the correct policy first for all five store questions. It returned no match for a question about the weather.</p>
+              <div class="shopassist-links">
+                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent" target="_blank" rel="noopener">Source code ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent/actions/workflows/ci.yml" target="_blank" rel="noopener">17 backend tests · CI ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent#retrieval-evaluation" target="_blank" rel="noopener">RAG results ↗</a>
+              </div>
             </div>
-            <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent" target="_blank" rel="noopener">View Repo →</a>
-          </div>
+            <figure>
+              <video controls playsinline preload="none" poster="assets/shopassist.png" aria-label="ShopAssist AI demo showing a return question, order lookup and cancellation approval">
+                <source src="assets/shopassist.mp4" type="video/mp4">
+                <a href="https://github.com/Hassan-A-H/ai-customer-support-agent/releases/download/v1.0.0/ShopAssist-AI-Demo.mp4">Download the demo</a>
+              </video>
+              <figcaption>
+                <span>Product demo · 57 seconds</span>
+                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent#demo" target="_blank" rel="noopener">Screenshots ↗</a>
+              </figcaption>
+            </figure>
+          </article>
 
           <div class="project-card" data-reveal="up">
             <span class="project-emoji">🍔</span>
