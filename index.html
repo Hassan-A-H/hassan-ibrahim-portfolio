@@ -203,18 +203,23 @@
             <div>
               <span class="kicker">Featured project</span>
               <h3 id="shopassist-title">ShopAssist AI</h3>
-              <p>I built a customer support agent that looks up orders and answers questions about store policies. It waits for human approval before cancelling an order and can switch AI providers if one fails.</p>
+              <p>I built a support agent that looks up orders, answers policy questions and waits for approval before cancelling an order. It can switch AI providers if one fails.</p>
               <div class="project-tags">
                 <span class="chip">React</span>
                 <span class="chip">Node.js</span>
                 <span class="chip">Express</span>
                 <span class="chip">MongoDB</span>
                 <span class="chip">RAG</span>
+                <span class="chip">Docker</span>
+                <span class="chip">GitHub Actions</span>
               </div>
-              <p>In a six-question test, the system ranked the correct policy first for all five store questions. It returned no match for a question about the weather.</p>
+              <p>In six retrieval tests, the right policy ranked first for all five shop questions. A weather question returned no match.</p>
+              <p>GitHub Actions publishes Docker images to GitHub Container Registry, deploys the backend to Render and checks that the live commit SHA matches.</p>
+              <p>The demo uses sample data. On Render’s free tier, the first reply can take about a minute.</p>
               <div class="shopassist-links">
+                <a class="project-link" href="https://shopassist-8d1l.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
                 <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent" target="_blank" rel="noopener">Source code ↗</a>
-                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent/actions/workflows/ci.yml" target="_blank" rel="noopener">17 backend tests · CI ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent/actions/workflows/ci.yml" target="_blank" rel="noopener">17 backend tests · CI/CD ↗</a>
                 <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent#retrieval-evaluation" target="_blank" rel="noopener">RAG results ↗</a>
               </div>
             </div>
