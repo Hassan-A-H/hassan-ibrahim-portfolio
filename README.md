@@ -1,53 +1,26 @@
-# Hassan Ibrahim — Portfolio
+# Hassan Ibrahim · Developer portfolio
 
-Personal portfolio website for full-stack development and applied AI opportunities.
+[Visit the portfolio](https://hassan-a-h.github.io/hassan-ibrahim-portfolio/) · [Watch the ShopAssist demo](https://hassan-a-h.github.io/hassan-ibrahim-portfolio/#projects) · [LinkedIn](https://www.linkedin.com/in/enghassanahmed23/)
 
-## Live site
+I built this single-page site with HTML, CSS and JavaScript. The projects section includes a 57-second demo of my customer support agent.
 
-After enabling GitHub Pages, the site should be available at:
+## ShopAssist AI
 
-`https://hassan-a-h.github.io/hassan-ibrahim-portfolio/`
+[Source code](https://github.com/Hassan-A-H/ai-customer-support-agent) · [Screenshots](https://github.com/Hassan-A-H/ai-customer-support-agent#demo) · [Retrieval evaluation](https://github.com/Hassan-A-H/ai-customer-support-agent#retrieval-evaluation)
 
-If the repository name or GitHub username differs, update this URL accordingly.
+The agent can look up an order on its own. Cancelling one requires an explicit decision. The demo ends with a rejection so you can see that the order stays unchanged.
 
-## Tech stack
+## Preview locally
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts (Syne and DM Sans)
-
-No build step or package installation is required.
-
-## Run locally
-
-Open `index.html` in a browser, or run from this directory:
+Run this from the repository root and open [the local preview](http://127.0.0.1:8000/). Press Ctrl+C to stop the server. No build step is required.
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then visit `http://localhost:8000`.
+## Source guide
 
-## Deploy with GitHub Pages
-
-1. Create a **public** repository named `hassan-ibrahim-portfolio`.
-2. Upload the contents of the nested `hassan-ibrahim-portfolio/` folder so `index.html`, `css/`, `js/`, and `assets/` are at the repository root.
-3. Open **Settings → Pages** in the repository.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the site.
-
-## Before publishing
-
-- Confirm each project description matches the current implementation.
-- Add repository/demo links for projects only when the links are public and working.
-- Confirm the contact email, LinkedIn URL, education dates, language levels, and work history.
-- Avoid performance metrics unless you can explain how they were measured.
-- The profile photo is stored once at `assets/profile.jpg` and reused across the page.
-
-## Project links
-
-- ShopAssist AI: https://github.com/Hassan-A-H/ai-customer-support-agent
-- GitHub profile: https://github.com/Hassan-A-H
-- LinkedIn: https://linkedin.com/in/enghassanahmed23
+- [index.html](index.html) contains the project cards, video player, education and contact links.
+- [css/style.css](css/style.css) defines the layout and responsive styles.
+- [js/main.js](js/main.js) handles mobile navigation, scrolling and canvas animation.
+- [Video poster](assets/shopassist.png) and [demo recording](assets/shopassist.mp4) are served directly from the repository.
