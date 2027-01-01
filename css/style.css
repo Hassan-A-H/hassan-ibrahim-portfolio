@@ -241,7 +241,7 @@
   .job-badges .chip{border-color:rgba(255,255,255,.14);}
 
   /* ---------- Projects ---------- */
-  .projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;}
+  .projects-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;}
   .project-card{
     position:relative;overflow:hidden;border-radius:var(--radius);padding:34px 28px;
     background:var(--surface);border:1px solid var(--border);
@@ -253,7 +253,6 @@
   }
   .project-card:hover{transform:translateY(-10px);box-shadow:0 25px 50px -20px rgba(91,61,245,.4);}
   .project-card:hover::before{left:100%;}
-  .project-emoji{font-size:2.2rem;margin-bottom:18px;display:inline-block;}
   .project-card h3{font-size:1.2rem;margin-bottom:10px;}
   .project-card p{color:var(--text-muted);font-size:.92rem;margin-bottom:20px;}
   .project-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;}
@@ -262,28 +261,32 @@
     transition:gap .25s ease,color .25s ease;}
   .project-link:hover{gap:10px;color:var(--amber);}
 
-  .shopassist{
+  .featured-project{
     display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;
-    gap:clamp(24px,3vw,44px);grid-column:1/-1;
+    gap:clamp(24px,3vw,44px);scroll-margin-top:100px;
     background:linear-gradient(120deg,rgba(91,61,245,.14),var(--surface));
   }
-  .shopassist h3{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:16px;}
-  .shopassist p{color:#c3bfd8;}
-  .shopassist figure{margin:0;min-width:0;}
-  .shopassist video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:var(--bg);}
-  .shopassist video:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;}
-  .shopassist figcaption,.shopassist-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 20px;}
-  .shopassist figcaption{justify-content:space-between;margin-top:8px;color:#c3bfd8;font-size:.85rem;}
-  .shopassist .project-link{min-height:36px;}
+  #natours{background:linear-gradient(120deg,rgba(24,184,147,.11),var(--surface));}
+  #natours .kicker{color:#77efd1;}
+  .featured-project h3{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:16px;}
+  .featured-project p{color:#c3bfd8;}
+  .featured-project figure{margin:0;min-width:0;}
+  .featured-project video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:var(--bg);}
+  .featured-project video:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;}
+  .featured-project figcaption,.project-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 20px;}
+  .featured-project figcaption{justify-content:space-between;margin-top:8px;color:#c3bfd8;font-size:.85rem;}
+  .project-card .project-link{min-height:40px;}
+  .catalogue-preview{display:block;border-radius:12px;}
+  .catalogue-preview img{width:100%;height:auto;border-radius:inherit;}
+  .project-compact{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;}
+  .project-compact > div:first-child{flex:1 1 400px;}
+  .project-compact p,.project-compact .project-tags{margin-bottom:0;}
   @media (max-width:900px){
-    .shopassist{grid-template-columns:minmax(0,1fr);}
-  }
-  @media (max-width:660px){
-    .projects-grid{grid-template-columns:minmax(0,1fr);}
+    .featured-project{grid-template-columns:minmax(0,1fr);}
   }
   @media (max-width:540px){
-    .shopassist{padding:24px 18px;gap:16px;}
-    .shopassist .project-link{min-height:44px;}
+    .project-card{padding:24px 18px;gap:16px;}
+    .project-card .project-link{min-height:44px;}
   }
 
   /* ---------- Education & Languages ---------- */

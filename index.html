@@ -195,31 +195,28 @@
       <div class="wrap">
         <div class="section-head" data-reveal="up">
           <h2 class="section-title">Projects</h2>
-          <p>Selected projects showcasing full-stack development, API design, payments, and applied AI.</p>
+          <p>Both live demos use sample data. The first request may take up to a minute while the apps start on Render.</p>
         </div>
 
         <div class="projects-grid">
-          <article class="project-card shopassist" data-reveal="up" aria-labelledby="shopassist-title">
+          <article id="shopassist" class="project-card featured-project" data-reveal="up" aria-labelledby="shopassist-title">
             <div>
-              <span class="kicker">Featured project</span>
+              <span class="kicker">Applied AI · Customer support</span>
               <h3 id="shopassist-title">ShopAssist AI</h3>
-              <p>I built a support agent that looks up orders, answers policy questions and waits for approval before cancelling an order. It can switch AI providers if one fails.</p>
+              <p>I built a support agent that looks up orders and answers questions about returns. It asks for approval before cancelling an order and can switch AI providers if one fails.</p>
               <div class="project-tags">
                 <span class="chip">React</span>
                 <span class="chip">Node.js</span>
-                <span class="chip">Express</span>
                 <span class="chip">MongoDB</span>
                 <span class="chip">RAG</span>
                 <span class="chip">Docker</span>
                 <span class="chip">GitHub Actions</span>
               </div>
               <p>In six retrieval tests, the right policy ranked first for all five shop questions. A weather question returned no match.</p>
-              <p>GitHub Actions publishes Docker images to GitHub Container Registry, deploys the backend to Render and checks that the live commit SHA matches.</p>
-              <p>The demo uses sample data. On Render’s free tier, the first reply can take about a minute.</p>
-              <div class="shopassist-links">
-                <a class="project-link" href="https://shopassist-8d1l.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
-                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent" target="_blank" rel="noopener">Source code ↗</a>
-                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent/actions/workflows/ci.yml" target="_blank" rel="noopener">17 backend tests · CI/CD ↗</a>
+              <div class="project-links">
+                <a class="project-link" href="https://shopassist-8d1l.onrender.com/" target="_blank" rel="noopener" aria-label="ShopAssist AI live demo">Live demo ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent" target="_blank" rel="noopener" aria-label="ShopAssist AI source code">Source code ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent/actions/runs/50489608444" target="_blank" rel="noopener">17 backend tests ↗</a>
                 <a class="project-link" href="https://github.com/Hassan-A-H/ai-customer-support-agent#retrieval-evaluation" target="_blank" rel="noopener">RAG results ↗</a>
               </div>
             </div>
@@ -235,28 +232,49 @@
             </figure>
           </article>
 
-          <div class="project-card" data-reveal="up">
-            <span class="project-emoji">🍔</span>
-            <h3>Burger Ordering System</h3>
-            <p>A responsive burger-ordering platform featuring custom state management and dynamic pricing.</p>
-            <div class="project-tags">
-              <span class="chip">ReactJS</span>
-              <span class="chip">Custom State Management</span>
-              <span class="chip">UI/UX</span>
+          <article id="natours" class="project-card featured-project" data-reveal="up" aria-labelledby="natours-title">
+            <div>
+              <span class="kicker">Full-stack development · Tour booking</span>
+              <h3 id="natours-title">Natours</h3>
+              <p>Travellers can compare nine tours, explore each route and try Stripe Checkout in test mode. I added a list of stops so they can still plan and book when the map fails.</p>
+              <div class="project-tags">
+                <span class="chip">Node.js</span>
+                <span class="chip">Express</span>
+                <span class="chip">MongoDB</span>
+                <span class="chip">Stripe</span>
+                <span class="chip">Docker</span>
+                <span class="chip">GitHub Actions</span>
+              </div>
+              <p>I added server-side verification for Stripe webhooks. A unique checkout session ID prevents duplicate bookings if Stripe sends the same event twice.</p>
+              <div class="project-links">
+                <a class="project-link" href="https://natours-eehj.onrender.com/" target="_blank" rel="noopener" aria-label="Natours live demo">Live demo ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/Natours" target="_blank" rel="noopener" aria-label="Natours source code">Source code ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/Natours/actions/runs/53201726988" target="_blank" rel="noopener">43 tests · CI/CD ↗</a>
+                <a class="project-link" href="https://github.com/Hassan-A-H/Natours/releases/tag/v1.1.0" target="_blank" rel="noopener">Release v1.1.0 ↗</a>
+              </div>
             </div>
-          </div>
+            <figure>
+              <a class="catalogue-preview" href="https://natours-eehj.onrender.com/tour/the-forest-hiker" target="_blank" rel="noopener" aria-label="Open The Forest Hiker itinerary in Natours">
+                <img src="assets/natours.png" width="1400" height="755" loading="lazy" decoding="async" alt="Natours catalogue comparing The Sea Explorer, The Wine Taster and The Forest Hiker">
+              </a>
+              <figcaption>
+                <span>Tour catalogue · Stripe test mode</span>
+                <a class="project-link" href="https://github.com/Hassan-A-H/Natours#live-demo" target="_blank" rel="noopener">Demo login ↗</a>
+              </figcaption>
+            </figure>
+          </article>
 
-          <div class="project-card" data-reveal="up">
-            <span class="project-emoji">🧭</span>
-            <h3>Tour Booking Website</h3>
-            <p>A tour reservation platform with Stripe payment integration, REST APIs, and MongoDB.</p>
-            <div class="project-tags">
-              <span class="chip">NodeJS</span>
-              <span class="chip">Express</span>
-              <span class="chip">MongoDB</span>
-              <span class="chip">Stripe</span>
+          <article class="project-card project-compact" data-reveal="up" aria-labelledby="burger-title">
+            <div>
+              <h3 id="burger-title">Burger Ordering System</h3>
+              <p>Build a burger and see the price change as you add or remove ingredients.</p>
             </div>
-          </div>
+            <div class="project-tags">
+              <span class="chip">React</span>
+              <span class="chip">Redux</span>
+            </div>
+            <a class="project-link" href="https://github.com/Hassan-A-H/react-burger-app" target="_blank" rel="noopener" aria-label="Burger Ordering System source code">Source code ↗</a>
+          </article>
         </div>
       </div>
     </section>
